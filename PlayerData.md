@@ -9,8 +9,8 @@
 ```python
 >>> from fantasylcs import SeasonData, PlayerData
 >>> season = SeasonData("na", 16)
->>> doublelift = Player(season, 1803)
->>> doublelift = Player(season, "doublelift") # works as well
+>>> doublelift = PlayerData(season, 1803)
+>>> doublelift = PlayerData(season, "doublelift") # works as well
 ```
 
 ------------
