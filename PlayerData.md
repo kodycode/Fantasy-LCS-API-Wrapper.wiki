@@ -30,7 +30,7 @@
 
 ```python
 >>> doublelift.get_name()
-'doublelift'
+'Doublelift'
 ```
 
 ------------
