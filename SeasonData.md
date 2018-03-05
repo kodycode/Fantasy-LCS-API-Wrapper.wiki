@@ -1,4 +1,4 @@
-## Obtains data of the LCS season so far
+## Obtains data of the fantasy season so far
 
 **Initialization:**
 
