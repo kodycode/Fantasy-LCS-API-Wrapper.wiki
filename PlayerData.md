@@ -7,7 +7,7 @@
     * Player ID or Player name
 
 ```python
->>> from fantasyleague import SeasonData, PlayerData
+>>> from fantasylcs import SeasonData, PlayerData
 >>> season = SeasonData("na", 16)
 >>> doublelift = Player(season, 1803)
 >>> doublelift = Player(season, "doublelift") # works as well
