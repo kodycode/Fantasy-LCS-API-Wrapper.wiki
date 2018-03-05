@@ -131,10 +131,10 @@
 ------------
 **Get stats of a particular match**
 
+* Returns match stats of a player given a number in a range from the first match to the most recent match
+
 * Parameters:
     * match number - # of the match to get
-
-* Returns match stats of a player given a number in a range from the first match to the most recent match
 
 ```python
 >>> doublelift.get_match_stats(0)
