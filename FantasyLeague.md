@@ -1,4 +1,4 @@
-**Obtains general from the specified fantasy league**
+**Obtains general data from the specified fantasy league**
 
 Data used from https://fantasy.na.lolesports.com/en-US/league/1
 
