@@ -1,4 +1,4 @@
-## Obtains data of the LCS season so far
+## Obtains the player's seasonal data
 
 **Initialization:**
 
