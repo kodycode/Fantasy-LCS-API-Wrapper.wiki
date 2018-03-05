@@ -22,3 +22,5 @@ The regions that the API supports is what lolesports is shown to display for fan
 There's not much else to do with a `SeasonData` object, however it's needed for `PlayerData`.
 
 [**See `PlayerData` documentation here**](https://github.com/kodycode/Fantasy-LCS-API-Wrapper/wiki/PlayerData)
+
+------------
