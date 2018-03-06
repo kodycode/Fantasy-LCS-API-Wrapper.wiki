@@ -140,4 +140,20 @@
 >>> doublelift.get_match_stats(0)
 [1803, 202, 1927, 1, 2, 0, 4, 351, 0, 0, 0, 0, 0]
 ```
+
+__Defined values following the order of the list:__ <br>
+`player_id` - 1803 <br>
+`proTeamId` - 202 <br>
+`matchNumber` - 2000 <br>
+`gamesPlayed` - 1 <br>
+`kills` - 2 <br>
+`deaths` - 0 <br>
+`assists` - 4 <br>
+`cs` - 328 <br>
+`10+ K/A` - 0 <br>
+`double-kill` - 1 <br>
+`triple-kill` - 0 <br>
+`quadra-kill` - 0 <br>
+`penta-kill` - 0 <br>
+
 ------------
