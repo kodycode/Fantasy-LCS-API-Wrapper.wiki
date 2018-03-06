@@ -15,7 +15,7 @@ The regions that the API supports is what lolesports is shown to display for fan
 `na, lan, las, euw, eune, oce`
 
 ```python
->>> from fantasyleague import SeasonData
+>>> from fantasylcs import SeasonData
 >>> test = SeasonData("na", "16)
 ```
 
