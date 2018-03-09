@@ -145,12 +145,12 @@ __Defined values following the order of the list:__ <br>
 `Team ID` - 202 <br>
 `Match ID` - 2000.0 <br>
 `# games played` - 1 <br>
-`?` - 0 <br>
-`?` - 8 <br>
-`?` - 1 <br>
-`?` - 2 <br>
-`?` - 1 <br>
-`?` - 0 <br>
+`First Blood` - 0 (1 if true, else 0) <br>
+`Towers Destroyed` - 8 <br>
+`Baron Kills` - 1 <br>
+`Dragon Kills` - 2 <br>
+`win?` - 1 <br>
+`loss?` - 0 <br>
 `?` - 0 <br>
 
 ------------
