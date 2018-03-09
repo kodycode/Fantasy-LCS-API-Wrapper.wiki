@@ -108,8 +108,6 @@
 
 * Returns a list of all matches played by the player 
 
-**Note:** The list of matches are already organized by matches starting from the first week to the latest week
-
 ```python
 >>> doublelift.get_all_match_stats()
 [
