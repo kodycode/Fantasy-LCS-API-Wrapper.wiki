@@ -142,10 +142,10 @@
 ```
 
 __Defined values following the order of the list:__ <br>
-`player_id` - 1803 <br>
-`proTeamId` - 202 <br>
-`matchNumber` - 2000.0 <br>
-`gamesPlayed` - 1 <br>
+`Player ID` - 1803 <br>
+`Team ID` - 202 <br>
+`Match ID` - 2000.0 <br>
+`# games played` - 1 <br>
 `kills` - 4 <br>
 `deaths` - 0 <br>
 `assists` - 9 <br>
