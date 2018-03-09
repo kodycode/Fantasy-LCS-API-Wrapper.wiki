@@ -149,8 +149,8 @@ __Defined values following the order of the list:__ <br>
 `Towers Destroyed` - 8 <br>
 `Baron Kills` - 1 <br>
 `Dragon Kills` - 2 <br>
-`win` - 1 <br>
-`loss` - 0 <br>
+`Win` - 1 <br>
+`Loss` - 0 <br>
 `<30 minute win` - 0 <br>
 
 ------------
