@@ -19,10 +19,6 @@ The regions that the API supports is what lolesports is shown to display for fan
 >>> season = SeasonData("na", 16)
 ```
 
-There's not much else to do with a `SeasonData` object, however it's needed for `PlayerData`.
-
-[**See `PlayerData` documentation here**](https://github.com/kodycode/Fantasy-LCS-API-Wrapper/wiki/PlayerData)
-
 ------------
 **Get number of weeks in the fantasy season**
 
@@ -38,11 +34,12 @@ There's not much else to do with a `SeasonData` object, however it's needed for 
 
 * Returns a list of all the matches played during the lcs
 
+(Output shortened)
 ```python
 >>> season.get_all_matches()
 [
-    {id: 1921, riotId: "3b78f723-3663-47b0-9f75-59f919dfb9c5", week: 1, time: "2018-01-19T09:00:00",…}
-    {id: 1970, riotId: "a8d140aa-cd2d-4d01-8efc-705e6f52f774", week: 1, time: "2018-01-19T10:00:00",…}
+    {'id': 1921, 'riotId': "3b78f723-3663-47b0-9f75-59f919dfb9c5", 'week': 1, 'time': "2018-01-19T09:00:00",…}
+    {'id': 1970, 'riotId': "a8d140aa-cd2d-4d01-8efc-705e6f52f774", 'week': 1, 'time': "2018-01-19T10:00:00",…}
     ...
     ...
 ]
@@ -53,11 +50,12 @@ There's not much else to do with a `SeasonData` object, however it's needed for 
 
 * Returns a list of all the players in lcs
 
+(Output shortened)
 ```python
 >>> season.get_all_players()
 [
-    {id: 1696, riotId: 261, name: "Boris",…}
-    {id: 1697, riotId: 774, name: "Akaadian",…}
+    {'id': 1696, 'riotId': 261, 'name': "Boris",…}
+    {'id': 1697, 'riotId': 774, 'name': "Akaadian",…}
     ...
     ...
 ]
@@ -68,11 +66,12 @@ There's not much else to do with a `SeasonData` object, however it's needed for 
 
 * Returns a list of all the teams in lcs
 
+(Output shortened)
 ```python
 >>> season.get_all_teams()
 [
-    {id: 191, riotId: 33, name: "H2K", shortName: "H2K", flavorTextEntries: [],…}
-    {id: 192, riotId: 97, name: "Splyce", shortName: "SPY", flavorTextEntries: [],…}
+    {'id': 191, 'riotId': 33, 'name': "H2K", 'shortName': "H2K", 'flavorTextEntries': [],…}
+    {'id': 192, 'riotId': 97, 'name': "Splyce", 'shortName': "SPY", 'flavorTextEntries': [],…}
     ...
     ...
 ]
@@ -182,6 +181,7 @@ False
 
 * Returns a dict of all the stats available
 
+(Output shortened)
 ```python
 >>> season.get_season_stats()
 {
@@ -197,6 +197,7 @@ False
 
 * Returns a list of all the actual player stats available
 
+(Output shortened)
 ```python
 >>> season.get_all_actual_player_stats()
 {
@@ -209,6 +210,7 @@ False
 
 * Returns a list of all the actual team stats available
 
+(Output shortened)
 ```python
 >>> season.get_all_actual_team_stats()
 {
@@ -221,6 +223,7 @@ False
 
 * Returns a list of all the projected player stats available
 
+(Output shortened)
 ```python
 >>> season.get_all_projected_player_stats()
 {
@@ -229,10 +232,11 @@ False
 ```
 
 ------------
-**Get all proejected team stats**
+**Get all projected team stats**
 
 * Returns a list of all the projected team stats available
 
+(Output shortened)
 ```python
 >>> season.get_all_projected_team_stats()
 {
