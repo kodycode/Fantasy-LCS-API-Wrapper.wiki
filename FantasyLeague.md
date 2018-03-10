@@ -154,6 +154,7 @@ The regions that the API supports is what lolesports is shown to display for fan
 
 * Returns a list of all the fantasy matches
 
+(Output shortened)
 ```python
 >>> test.get_fantasy_matches()
 [{
