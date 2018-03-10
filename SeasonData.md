@@ -16,7 +16,7 @@ The regions that the API supports is what lolesports is shown to display for fan
 
 ```python
 >>> from fantasylcs import SeasonData
->>> season = SeasonData("na", "16)
+>>> season = SeasonData("na", 16)
 ```
 
 There's not much else to do with a `SeasonData` object, however it's needed for `PlayerData`.
@@ -122,5 +122,72 @@ There's not much else to do with a `SeasonData` object, however it's needed for 
 		'NA': '2018-03-17T14:00:00',
 		'EU': '2018-03-16T10:00:00'
 	}
+}
+```
+
+------------
+**Get roster trends status**
+
+* Returns 
+    * true if roster trends are disabled
+    * false if roster trends are enabled
+
+```python
+>>> season.get_roster_trends_status()
+False
+```
+
+------------
+**Get season start time**
+
+* Returns the time when the fantasy season begins
+
+```python
+>>> season.get_season_start_time()
+'2018-01-15T00:00:00'
+```
+
+------------
+**Get season end time**
+
+* Returns the time when the fantasy season ends
+
+```python
+>>> season.get_season_end_time()
+'2018-03-19T00:00:00'
+```
+
+------------
+**Get season name**
+
+* Returns the season name
+
+```python
+>>> season.get_season_name()
+'Spring 2018'
+```
+
+------------
+**Get season split**
+
+* Returns the season split
+
+```python
+>>> season.get_season_split()
+'SPRING'
+```
+
+------------
+**Get season stats**
+
+* Returns a dict of all the stats available
+
+```python
+>>> season.get_season_stats()
+{
+    'actualPlayerStats': [[1702, 198, 1996, 1, 7, 0, 7, 311, 3, 0, 0, 0, 0], [1807, 197, 1996, 1, 0, 2, 2, 292, 0, 0, 0, 0, 0],…],
+    'actualTeamStats': [[198, 1996, 1, 1, 9, 1, 2, 1, 0, 1], [197, 1996, 1, 0, 0, 0, 1, 0, 1, 0],…],
+    'projectedPlayerStats': [[1716, 202, 1936, 1, 1.8, 2.8, 5.7, 238.3, 0, 0, 0, 0, 0],…],
+    'projectedTeamStats': [[202, 1936, 1, 0, 6, 0.7, 2.4, 1, 0, 0], [206, 1950, 1, 1, 7, 0.9, 2.9, 1, 0, 0],…]
 }
 ```
