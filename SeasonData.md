@@ -20,6 +20,17 @@ The regions that the API supports is what lolesports is shown to display for fan
 ```
 
 ------------
+**Get season data**
+
+* Returns season data
+
+(Output shortened)
+```python
+>>> season.get_season_data()
+{seasonName: "Spring 2018", seasonSplit: "SPRING", seasonBegins: "2018-01-15T00:00:00",…}
+```
+
+------------
 **Get number of weeks in the fantasy season**
 
 * Returns the number of weeks there are during the fantasy season
