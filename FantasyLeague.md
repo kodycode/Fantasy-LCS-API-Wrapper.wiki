@@ -19,8 +19,17 @@ The regions that the API supports is what lolesports is shown to display for fan
 ```
 
 ----------
+**Get Fantasy ID**
 
-**Get Fantasy Names**
+* Returns the id of the fantasy league
+
+```python
+>>> test.get_fantasy_id()
+1
+```
+
+----------
+**Get Fantasy Name**
 
 * Returns the name of the fantasy league
 
@@ -49,6 +58,17 @@ The regions that the API supports is what lolesports is shown to display for fan
 ```python
 >>> test.get_current_week()
 12
+```
+
+----------
+
+**Get number of ignored weeks**
+
+* Returns the total number of weeks ignored in the fantasy league
+
+```python
+>>> test.get_ignored_weeks()
+4
 ```
 
 ----------
@@ -303,6 +323,20 @@ The regions that the API supports is what lolesports is shown to display for fan
 ```python
 >>> test.get_fantasy_role_limit()
 2
+```
+
+----------
+
+**Get Predraft Phase**
+
+
+* Returns predraft phase
+    * True if league still needs to draft
+    * False if players already drafted
+
+```python
+>>> test.get_predraft_phase()
+False
 ```
 
 ----------
