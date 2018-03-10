@@ -154,3 +154,57 @@ __Defined values following the order of the list:__ <br>
 `<30 minute win` - 0 <br>
 
 ------------
+**Get all projected match stats**
+
+* Returns a list of all projected matches to be played by the team
+
+```python
+>>> liquid.get_all_projected_stats()
+[
+	[202, 1936, 1, 0, 6, 0.7, 2.4, 1, 0, 0],
+	[202, 2000.0, 1, 1, 7, 1.1, 2.8, 1, 0, 0],
+	[202, 2053, 1, 1, 7, 0.86, 2.57, 1, 0, 0],
+	[202, 2057, 1, 1, 7, 0.81, 2.62, 1, 0, 0],
+	[202, 1932, 1, 1, 8, 1.04, 2.62, 1, 0, 0],
+	[202, 1994, 1, 1, 9, 1.11, 3.88, 0, 0, 0],
+	[202, 2071, 1, 1, 8, 0.98, 2.78, 1, 0, 0],
+	[202, 1931, 1, 1, 7, 0.82, 2.5, 0, 0, 0],
+	[202, 2056, 1, 1, 7, 1.13, 2.97, 1, 0, 0],
+	[202, 2047, 1, 1, 8, 0.78, 3.54, 1, 0, 0],
+	[202, 2077, 1, 1, 7, 0.79, 2.1, 1, 0, 0],
+	[202, 2006, 1, 1, 8, 0.79, 3.34, 1, 0, 0],
+	[202, 1927, 1, 1, 7, 1.06, 3.08, 1, 0, 0],
+	[202, 2033, 1, 1, 7, 0.94, 2.56, 1, 0, 0],
+	[202, 2003, 1, 1, 7, 0.7, 2.23, 1, 0, 0],
+	[202, 1989, 1, 1, 8, 1.1, 2.64, 1, 0, 0],
+	[202, 2013, 1, 0, 7, 0.77, 2.3, 0, 0, 0],
+	[202, 1958, 1, 1, 7, 0.89, 2.76, 0, 0, 0]
+]
+```
+
+
+------------
+**Get stats of a particular projection**
+
+* Returns projected stats of a team given a number in a range from the first match to the most recent match
+
+* Parameters:
+    * match number - # of the match to get
+
+```python
+>>> liquid.get_projected_stats(0)
+[202, 1936, 1, 0, 6, 0.7, 2.4, 1, 0, 0]
+```
+
+__Defined values following the order of the list:__ <br>
+`Team ID` - 202 <br>
+`Match ID` - 1936.0 <br>
+`# games played` - 1 <br>
+`First Blood` - 0 <br>
+`Towers Destroyed` - 6 <br>
+`Baron Kills` - 0.7 (not sure why this is a decimal..) <br>
+`Dragon Kills` - 2.4 (not sure why this is a decimal..) <br>
+`Win` - 1 <br>
+`Loss` - 0 <br>
+`<30 minute win` - 0 <br>
+
