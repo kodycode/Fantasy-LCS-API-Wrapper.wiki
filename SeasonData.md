@@ -191,3 +191,53 @@ False
     'projectedTeamStats': [[202, 1936, 1, 0, 6, 0.7, 2.4, 1, 0, 0], [206, 1950, 1, 1, 7, 0.9, 2.9, 1, 0, 0],…]
 }
 ```
+
+------------
+**Get all actual player stats**
+
+* Returns a list of all the actual player stats available
+
+```python
+>>> season.get_all_actual_player_stats()
+{
+    [[1702, 198, 1996, 1, 7, 0, 7, 311, 3, 0, 0, 0, 0], [1807, 197, 1996, 1, 0, 2, 2, 292, 0, 0, 0, 0, 0],…]
+}
+```
+
+------------
+**Get all actual team stats**
+
+* Returns a list of all the actual team stats available
+
+```python
+>>> season.get_all_actual_team_stats()
+{
+    [[198, 1996, 1, 1, 9, 1, 2, 1, 0, 1], [197, 1996, 1, 0, 0, 0, 1, 0, 1, 0],…]
+}
+```
+
+------------
+**Get all projected player stats**
+
+* Returns a list of all the projected player stats available
+
+```python
+>>> season.get_all_projected_player_stats()
+{
+    [[1716, 202, 1936, 1, 1.8, 2.8, 5.7, 238.3, 0, 0, 0, 0, 0],…]
+}
+```
+
+------------
+**Get all proejected team stats**
+
+* Returns a list of all the projected team stats available
+
+```python
+>>> season.get_all_projected_team_stats()
+{
+    [[202, 1936, 1, 0, 6, 0.7, 2.4, 1, 0, 0], [206, 1950, 1, 1, 7, 0.9, 2.9, 1, 0, 0],…]
+}
+```
+
+------------
